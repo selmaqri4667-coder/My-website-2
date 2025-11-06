@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  
+  <title>signup</title>
+</head>
+<body 
+  style=" background-color: #0b0b0b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: arial,sans-serif;
+  
+  background-image: url(https://files.catbox.moe/xxbkx0.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment:fixed;
+  color: white;">
+  <style>
+  h3{ position: absolute;
+  top: 20px;
+  left: 40px;
+  color: whitesmoke;
+  font-family: Arial, sans-serif;
+  }
+    
+  </style>
+    <h3>Creat an account</h3>
+<div style="background-color: ;
+  padding: 40px;
+  border-radius: 15;
+  box-shadow: 0 0 15px rgba(255.255.255.0.1);
+  width: 300px;
+  text-align: center;
+  color: white;">
+  
+   <input type="text" id="username" placeholder="username or Gmail" style="
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius:8px;
+    background-color: darkgray;
+    color: white;">
+      <input type="text" id="password" placeholder="password" style="
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius:8px;
+    background-color: darkgray;
+    color: white;">
+     <button style="background-color: darkred;
+    color: white;
+    border: none;
+    padding:10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;"onclick="register()">Create account</button>
+  
+  
+    
+    
+    <script>
+    function register() {
+    const username = document.getElementById("username"). value;
+    const password = document.getElementById("password"). value;
+    if(username&& password) {
+      localStorage.setItem("username", username);
+      localStorage.setItem("password", password);
+      
+      window.location.href="index.html";
+    } else{
+      alert("enter your information ");
+    }
+    
+    }
+      
+    </script>
+    
+    </html>

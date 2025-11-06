@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FrameShift</title>
+  </head>
+  <body
+  
+  style=" background-color: #0b0b0b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: arial,sans-serif;
+  
+  background-image: url(https://files.catbox.moe/cg3jz9.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment:fixed;
+  color: white;">
+    
+  <div style="background-color: ;
+  padding: 40px;
+  border-radius: 15;
+  box-shadow: 0 0 15px rgba(255.255.255.0.1);
+  width: 300px;
+  text-align: center;
+  color: white;">
+    <input type="text" id="username" placeholder="username" style="
+    width: 90%;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius:8px;
+    background-color: #333;
+    color: white;">
+    
+    <input id="password" placeholder="Password" style="
+    width: 90%;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius:10px;
+    background-color: #333;
+    color: white;">
+    <button style="background-color: darkred;
+    color: white;
+    border: none;
+    padding:10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;"onclick="login()">تسجيل الدخول </button>
+  <p style="margin-top: 15px font-size: 14px;">You don't have account?<a href="signup.html" style="color: skyblue;">create a new account</a> </p>
+  
+    
+  </div>
+   
+  </body>
+  <script>
+  function login() {
+  const username = document.getElementById("username"). value;
+  const password = document.getElementById("password"). value;
+  const savedUsername = localStorage.getItem("username");
+  const savedPassword = localStorage.getItem("password");
+  if(username === savedUsername && password === savedPassword) { 
+  window.location.href= "home.html";
+  } else { 
+  alert("إسم المستخدم أو كلمة المرور غير صحيحة!");
+  }
+  }
+    
+  </script>
+  </html>
+  
+     
+   
